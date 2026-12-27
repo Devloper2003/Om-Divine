@@ -1,0 +1,24 @@
+skills/
+node_modules/
+
+# build outputs
+.next/
+out/
+
+# secrets & environment
+.env
+.env.*
+
+# runtime data
+data/
+*.log
+
+# lockfiles: npm package-lock.json is the single source of truth
+bun.lock
+
+# local user folders (not website code)
+download/
+upload/
+
+# static-build helper backup dir
+.api_hidden/
